@@ -1,5 +1,5 @@
-wplawyer_attorney_title(); 
-wplawyer_attorney_bar_number(); 
+`wplawyer_attorney_title();`
+`wplawyer_attorney_bar_number();`
 wplawyer_attorney_address(); 
 wplawyer_attorney_email(); 
 wplawyer_attorney_mobile(); 
